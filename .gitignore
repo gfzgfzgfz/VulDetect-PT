@@ -1,0 +1,14 @@
+# 数据集通过百度网盘分发，不纳入 Git 仓库（超过 GitHub 100MB 单文件限制）
+数据集/
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 运行输出
+predictions.jsonl
+*.log
